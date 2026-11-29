@@ -1,20 +1,20 @@
 # Hi, I'm Roobal 👋
 
-### Integrated Marketing · Campaigns · Growth & Demand Gen · CRM & Lifecycle · MarTech · AI Workflows
+### Integrated Marketing · Product Marketing & GTM · Growth & Demand Gen · CRM & Lifecycle · MarTech · Building with AI
 
-I’m a commercially focused marketing professional with **6 years of experience** across EdTech, Fintech, SaaS and digital products.
+I’m a commercially focused marketing professional with **6+ years of experience** across EdTech, Fintech, SaaS and digital products.
 
 My experience spans **India and the UK**, with campaigns and marketing activity across **UK, US / North America, EMEA and APAC markets**.
 
-My work sits at the intersection of **commercial strategy, customer behaviour, campaign execution, CRM, technology and performance**.
+My work sits at the intersection of commercial strategy, product positioning, customer behaviour, creativity, technology and performance.
 
-I work across the full marketing lifecycle, from defining audiences and propositions through acquisition, demand generation, nurture, conversion and retention, while connecting channels, CRM, Sales and measurement into one joined up journey.
+I see marketing as one connected commercial journey, from audience intelligence and product positioning through acquisition, demand generation, conversion and retention. I connect strategy, channels, CRM, Sales and measurement to drive meaningful business outcomes.
 
-I also build systems around that work, using automation and AI to reduce operational friction, structure complex workflows and help marketers make better decisions.”
+Beyond marketing, I build applications and intelligent workflows using AI and automation to solve practical commercial challenges, simplify complex processes and improve decision-making.
 
 ### 🚀 Featured work
 
-I build practical projects around **marketing, audience behaviour, lifecycle, workflow design and AI**.
+I build practical solutions across competitive intelligence, product positioning, customer retention, marketing automation, audience research and AI workflows.
 
 📂 **[Explore my repositories](https://github.com/roobalgupta?tab=repositories)**
 
